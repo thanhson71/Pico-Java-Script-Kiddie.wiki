@@ -21,7 +21,7 @@ sang dạng số như trong code : **key.charCodeAt(i) — 48**) .
 **Line 20-22 :** Vòng lặp bên trong phân dãy byte ảnh thành các block 16 byte ( có tổng cộng 45
 block : 720/16=45 )
 
-Line 21: Kết quả các byte được giải mã lưu trong mảng result.
+**Line 21**: Kết quả các byte được giải mã lưu trong mảng result.
 
 
 Nếu thực hiện vét cạn thì không gian khóa sẽ là **10^16** , xem chừng không khả thi. 
