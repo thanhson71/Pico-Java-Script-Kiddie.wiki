@@ -2,7 +2,7 @@
 
 Trang web bao gồm hai thành phần là ô nhập và nút Submit. 
 Bản chất của dữ liệu nhập vào là **key** (khóa) dùng để giải mã một hình ảnh hợp lệ.
-Nếu nhập sai **key **thì sẽ trả về ảnh lỗi, còn không sẽ trả về một hình ảnh.
+Nếu nhập sai **key** thì sẽ trả về ảnh lỗi, còn không sẽ trả về một hình ảnh.
 
 Để giải quyết, chúng ta cần phải hiểu source code trước và tìm cách brute-force khóa
 dựa trên dữ kiện.
