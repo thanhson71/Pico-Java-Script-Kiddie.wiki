@@ -26,7 +26,7 @@ block : 720/16=45 )
 
 Nếu thực hiện vét cạn thì không gian khóa sẽ là **10^16** , xem chừng không khả thi. 
 
-Xem hình minh họa cách thuật toán thực hiện với khóa bất kì :
+Xem hình minh họa cách đoạn code thực hiện với khóa bất kì :
 
 _https://miro.medium.com/max/4038/1*YlS3IeSWv_1CYTZXCgECuw.gif_
 
