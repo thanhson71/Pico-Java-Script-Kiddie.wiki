@@ -1,7 +1,7 @@
 **JAVA Script Kiddle 1 (2019)**
 
 Trang web bao gồm hai thành phần là ô nhập và nút Submit. 
-Bản chất của dữ liệu nhập vào là **key ** (khóa) dùng để giải mã một hình ảnh hợp lệ.
+Bản chất của dữ liệu nhập vào là **key** (khóa) dùng để giải mã một hình ảnh hợp lệ.
 Nếu nhập sai **key **thì sẽ trả về ảnh lỗi, còn không sẽ trả về một hình ảnh.
 
 Để giải quyết, chúng ta cần phải hiểu source code trước và tìm cách brute-force khóa
@@ -75,11 +75,11 @@ tức là đã biết bản rõ của 16 byte đầu tiên. Việc cần làm l�
 
 
 Bản chất của việc mã hóa ảnh  hay giải mã ảnh trong đoạn code trên là tái sắp xếp lại các
-byte trong một cột bằng cách dịch chuyển số hàng bằng tham số **shifter ** (mà giá trị của
+byte trong một cột bằng cách dịch chuyển số hàng bằng tham số **shifter** (mà giá trị của
 nó chính là lần lượt mỗi kí tự trong khóa theo từng vòng lặp ngoài). 16 giá trị **shifter**
  tương đương với **key** cần tìm.  
 
-Do khóa được dùng chỉ có dạng số ( 0-9) , nên giá trị của **shifter ** < 10 .
+Do khóa được dùng chỉ có dạng số ( 0-9) , nên giá trị của **shifter** < 10 .
 Cách tìm khóa ở đây là: 
 - Tìm tại mỗi cột trong 10 dòng đầu tiên xem có giá trị nào bằng giá trị byte tương ứng
 trong 16 byte đầu tiên mặc định kể trên. Xác định vị trị dòng đó là dòng số mấy, đó là giá trị
