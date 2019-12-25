@@ -1,4 +1,4 @@
-**JAVA Script Kiddle 1**
+**JAVA Script Kiddle 1 (2019)**
 
 Trang web bao gồm hai thành phần là ô nhập và nút Submit. 
 Bản chất của dữ liệu nhập vào là **key **(khóa) dùng để giải mã một hình ảnh hợp lệ.
